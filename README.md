@@ -39,13 +39,13 @@ Supabase'da email tasdiqlash yoqilgan bo‘ladi. Sinov paytida uni Authenticatio
 | `lib/data.ts` | So‘zlar, intervalli takrorlash, XP, ovoz |
 | `lib/placement.ts` | Adaptiv test algoritmi |
 | `lib/i18n.ts` | O‘zbek va rus tilidagi matnlar |
-| `content/` | Kontent manbasi: `words.txt`, `grammar.json` |
+| `content/` | Kontent manbasi: `lexicon/part-*.json` (2 809 so‘z), `grammar.json` |
 | `supabase/` | `schema.sql` (jadvallar, RLS, RPC) va `seed.sql` (kontent) |
 
 ## Kontent qo‘shish
 
 - **Bitta-bitta:** o‘qituvchi paneli → "So‘z qo‘shish".
-- **Ko‘plab:** `content/words.txt` ga qator qo‘shing (`word|pos|level|uz|ru|example`, misolda so‘z `*yulduzcha*` bilan), `node scripts/make-seed.mjs` ni ishga tushiring va hosil bo‘lgan `supabase/seed.sql` ni SQL Editor'da bajaring. Mavjud so‘zlar takrorlanmaydi.
+- **So‘zlar:** `content/lexicon/part-*.json` faylida har bir so‘z `[word, rank, pos, ru, uz, [misol1, misol2], emoji?]` ko‘rinishida; misolda so‘z `*yulduzcha*` bilan belgilanadi. `node scripts/make-seed.mjs` ni ishga tushiring va hosil bo‘lgan `supabase/seed.sql` ni SQL Editor'da bajaring. Mavjud so‘zlar yangilanadi (takrorlanmaydi).
 - Grammatika mavzulari `content/grammar.json` da. Diqqat: `seed.sql` grammatika mavzularini har safar qayta qo‘shadi, shuning uchun yangi mavzuni alohida `insert` bilan kiriting.
 
 ## Qanday ishlaydi

@@ -1,0 +1,1206 @@
+[
+[
+"reckon",
+2701,
+"v",
+"считать, полагать",
+"deb o‘ylamoq, hisoblamoq",
+[
+"I *reckon* it will rain.",
+"How much do you *reckon* it costs?"
+]
+],
+[
+"silly",
+2702,
+"adj",
+"глупый, дурацкий",
+"ahmoqona, bema’ni",
+[
+"It was a *silly* mistake.",
+"Don't be *silly*!"
+]
+],
+[
+"transportation",
+2703,
+"n",
+"транспорт, перевозка",
+"transport, tashish",
+[
+"Public *transportation* is good here.",
+"The *transportation* of goods is expensive."
+]
+],
+[
+"harbor",
+2704,
+"n",
+"гавань, порт",
+"bandargoh, port",
+[
+"The ships are in the *harbor*.",
+"We walked along the *harbor*."
+]
+],
+[
+"comedy",
+2705,
+"n",
+"комедия",
+"komediya",
+[
+"We watched a *comedy* last night.",
+"I like *comedy* films."
+]
+],
+[
+"chase",
+2706,
+"v",
+"гнаться, преследовать",
+"quvmoq, ta’qib qilmoq",
+[
+"The dog *chased* the cat.",
+"The police *chased* the car."
+]
+],
+[
+"storage",
+2707,
+"n",
+"хранение, хранилище",
+"saqlash, ombor",
+[
+"We need more *storage* space.",
+"My phone has no *storage* left."
+]
+],
+[
+"universe",
+2708,
+"n",
+"вселенная",
+"koinot, olam",
+[
+"The *universe* is very big.",
+"Are we alone in the *universe*?"
+]
+],
+[
+"horrible",
+2709,
+"adj",
+"ужасный",
+"dahshatli, jirkanch",
+[
+"The weather is *horrible*.",
+"It was a *horrible* accident."
+]
+],
+[
+"sheep",
+2710,
+"n",
+"овца",
+"qo‘y",
+[
+"There are many *sheep* in the field.",
+"The farmer has fifty *sheep*."
+],
+"🐑"
+],
+[
+"lover",
+2711,
+"n",
+"любитель; возлюбленный",
+"ishqiboz; sevgili",
+[
+"She is a music *lover*.",
+"He is a *lover* of good food."
+]
+],
+[
+"rat",
+2712,
+"n",
+"крыса",
+"kalamush",
+[
+"There is a *rat* in the garden.",
+"The cat caught a *rat*."
+],
+"🐀"
+],
+[
+"portrait",
+2713,
+"n",
+"портрет",
+"portret",
+[
+"She painted a *portrait* of her mother.",
+"There is a *portrait* on the wall."
+]
+],
+[
+"innocent",
+2714,
+"adj",
+"невиновный, невинный",
+"aybsiz, begunoh",
+[
+"He is *innocent*.",
+"The court found her *innocent*."
+]
+],
+[
+"substitute",
+2715,
+"n",
+"замена",
+"o‘rinbosar, o‘rnini bosuvchi",
+[
+"There is no *substitute* for hard work.",
+"He came on as a *substitute*."
+]
+],
+[
+"supplement",
+2716,
+"n",
+"дополнение, добавка",
+"qo‘shimcha, ilova",
+[
+"I take a vitamin *supplement*.",
+"The newspaper has a weekend *supplement*."
+]
+],
+[
+"adjustment",
+2717,
+"n",
+"корректировка, настройка",
+"sozlash, tuzatish",
+[
+"We made a small *adjustment* to the plan.",
+"The seat needs an *adjustment*."
+]
+],
+[
+"reasonably",
+2718,
+"adv",
+"разумно, довольно",
+"oqilona, ancha",
+[
+"The price is *reasonably* low.",
+"She speaks English *reasonably* well."
+]
+],
+[
+"filter",
+2719,
+"n",
+"фильтр",
+"filtr",
+[
+"Change the water *filter*.",
+"The camera has a special *filter*."
+]
+],
+[
+"flexible",
+2720,
+"adj",
+"гибкий",
+"moslashuvchan, egiluvchan",
+[
+"I have *flexible* working hours.",
+"We need to be *flexible*."
+]
+],
+[
+"abstract",
+2721,
+"adj",
+"абстрактный",
+"mavhum, abstrakt",
+[
+"It is an *abstract* idea.",
+"She paints *abstract* pictures."
+]
+],
+[
+"tent",
+2722,
+"n",
+"палатка",
+"chodir",
+[
+"We slept in a *tent*.",
+"Put up the *tent* near the river."
+],
+"⛺"
+],
+[
+"precise",
+2723,
+"adj",
+"точный",
+"aniq, puxta",
+[
+"Can you give me a *precise* time?",
+"Her answers are always *precise*."
+]
+],
+[
+"distant",
+2724,
+"adj",
+"далёкий, отдалённый",
+"uzoq, olis",
+[
+"We saw a *distant* light.",
+"He is a *distant* relative."
+]
+],
+[
+"stranger",
+2725,
+"n",
+"незнакомец",
+"notanish odam",
+[
+"Don't talk to *strangers*.",
+"A *stranger* asked me the way."
+]
+],
+[
+"shade",
+2726,
+"n",
+"тень; оттенок",
+"soya; tus",
+[
+"Let's sit in the *shade*.",
+"I like this *shade* of blue."
+]
+],
+[
+"grain",
+2727,
+"n",
+"зерно; крупинка",
+"don, g‘alla; zarra",
+[
+"The farm produces *grain*.",
+"There was not a *grain* of truth in it."
+]
+],
+[
+"situate",
+2728,
+"v",
+"располагать, размещать",
+"joylashtirmoq",
+[
+"The hotel is *situated* near the sea.",
+"The village is *situated* in a valley."
+]
+],
+[
+"summarize",
+2729,
+"v",
+"подводить итог, резюмировать",
+"xulosa qilmoq, qisqacha bayon etmoq",
+[
+"Can you *summarize* the main points?",
+"She *summarized* the article."
+]
+],
+[
+"leap",
+2730,
+"v",
+"прыгать, скакать",
+"sakramoq",
+[
+"The cat *leaped* onto the table.",
+"He *leaped* over the fence."
+]
+],
+[
+"snap",
+2731,
+"v",
+"щёлкать; ломаться с треском",
+"chertmoq; qarsillab sinmoq",
+[
+"The branch *snapped*.",
+"He *snapped* his fingers."
+]
+],
+[
+"probability",
+2732,
+"n",
+"вероятность",
+"ehtimollik",
+[
+"There is a high *probability* of rain.",
+"What is the *probability* of winning?"
+]
+],
+[
+"leather",
+2733,
+"n",
+"кожа (материал)",
+"charm",
+[
+"The bag is made of *leather*.",
+"He wore a *leather* jacket."
+]
+],
+[
+"uncertainty",
+2734,
+"n",
+"неопределённость",
+"noaniqlik",
+[
+"There is *uncertainty* about the future.",
+"The *uncertainty* worries me."
+]
+],
+[
+"swear",
+2735,
+"v",
+"клясться; ругаться",
+"qasam ichmoq; so‘kinmoq",
+[
+"I *swear* I didn't do it.",
+"Don't *swear* in front of the children."
+]
+],
+[
+"refugee",
+2736,
+"n",
+"беженец",
+"qochqin",
+[
+"The camp is full of *refugees*.",
+"She came to the country as a *refugee*."
+]
+],
+[
+"shore",
+2737,
+"n",
+"берег",
+"qirg‘oq, sohil",
+[
+"We walked along the *shore*.",
+"The boat reached the *shore*."
+]
+],
+[
+"monthly",
+2738,
+"adj",
+"ежемесячный",
+"oylik, har oylik",
+[
+"We pay a *monthly* fee.",
+"It is a *monthly* magazine."
+]
+],
+[
+"comprise",
+2739,
+"v",
+"состоять из, включать",
+"iborat bo‘lmoq, o‘z ichiga olmoq",
+[
+"The team *comprises* ten people.",
+"The house *comprises* three rooms."
+]
+],
+[
+"stir",
+2740,
+"v",
+"мешать, размешивать",
+"aralashtirmoq",
+[
+"*Stir* the soup.",
+"She *stirred* her tea."
+]
+],
+[
+"excitement",
+2741,
+"n",
+"волнение, восторг",
+"hayajon, zavq",
+[
+"The children shouted with *excitement*.",
+"There was great *excitement* before the game."
+]
+],
+[
+"sigh",
+2742,
+"v",
+"вздыхать",
+"xo‘rsinmoq, uh tortmoq",
+[
+"She *sighed* and closed the book.",
+"He *sighed* with relief."
+]
+],
+[
+"pregnancy",
+2743,
+"n",
+"беременность",
+"homiladorlik",
+[
+"She had an easy *pregnancy*.",
+"Smoking is dangerous during *pregnancy*."
+]
+],
+[
+"experimental",
+2744,
+"adj",
+"экспериментальный",
+"eksperimental, tajribaviy",
+[
+"It is an *experimental* drug.",
+"The school uses *experimental* methods."
+]
+],
+[
+"institutional",
+2745,
+"adj",
+"институциональный, относящийся к учреждению",
+"institutsional, muassasaga oid",
+[
+"The country needs *institutional* reform.",
+"It is an *institutional* problem."
+]
+],
+[
+"slice",
+2746,
+"n",
+"ломтик, кусок",
+"bo‘lak, tilim",
+[
+"Would you like a *slice* of bread?",
+"He ate two *slices* of pizza."
+]
+],
+[
+"wander",
+2747,
+"v",
+"бродить, блуждать",
+"kezmoq, sayr qilib yurmoq",
+[
+"We *wandered* around the old town.",
+"My mind *wandered* during the lesson."
+]
+],
+[
+"empire",
+2748,
+"n",
+"империя",
+"imperiya",
+[
+"The Roman *Empire* was very big.",
+"He built a business *empire*."
+]
+],
+[
+"subsequently",
+2749,
+"adv",
+"впоследствии, затем",
+"keyinchalik, so‘ngra",
+[
+"He was arrested and *subsequently* released.",
+"She *subsequently* became a doctor."
+]
+],
+[
+"gentle",
+2750,
+"adj",
+"нежный, мягкий",
+"muloyim, yumshoq",
+[
+"She has a *gentle* voice.",
+"Be *gentle* with the baby."
+]
+],
+[
+"attendance",
+2751,
+"n",
+"посещаемость, присутствие",
+"davomat, qatnashish",
+[
+"*Attendance* at the meeting was high.",
+"The teacher checks *attendance* every day."
+]
+],
+[
+"ownership",
+2752,
+"n",
+"собственность, владение",
+"egalik, mulkchilik",
+[
+"The *ownership* of the house changed.",
+"Car *ownership* is growing."
+]
+],
+[
+"qualification",
+2753,
+"n",
+"квалификация",
+"malaka",
+[
+"What *qualifications* do you have?",
+"She has a teaching *qualification*."
+]
+],
+[
+"suspend",
+2754,
+"v",
+"приостанавливать; отстранять",
+"to‘xtatib qo‘ymoq; chetlatmoq",
+[
+"The game was *suspended* because of rain.",
+"He was *suspended* from school."
+]
+],
+[
+"functional",
+2755,
+"adj",
+"функциональный, практичный",
+"funksional, amaliy",
+[
+"The kitchen is small but *functional*.",
+"The design is simple and *functional*."
+]
+],
+[
+"voluntary",
+2756,
+"adj",
+"добровольный",
+"ixtiyoriy, ko‘ngilli",
+[
+"She does *voluntary* work at a hospital.",
+"Attendance is *voluntary*."
+]
+],
+[
+"pale",
+2757,
+"adj",
+"бледный",
+"rangpar, oqargan",
+[
+"You look *pale*. Are you OK?",
+"She wore a *pale* blue dress."
+]
+],
+[
+"stain",
+2758,
+"n",
+"пятно",
+"dog‘",
+[
+"There is a *stain* on your shirt.",
+"I can't remove this *stain*."
+]
+],
+[
+"athlete",
+2759,
+"n",
+"спортсмен, атлет",
+"sportchi, atlet",
+[
+"She is a famous *athlete*.",
+"The *athletes* trained every day."
+]
+],
+[
+"organic",
+2760,
+"adj",
+"органический, натуральный",
+"organik, tabiiy",
+[
+"We buy *organic* vegetables.",
+"It is an *organic* farm."
+]
+],
+[
+"tongue",
+2761,
+"n",
+"язык (орган)",
+"til (a’zo)",
+[
+"The dog put out its *tongue*.",
+"I burned my *tongue* on hot tea."
+],
+"👅"
+],
+[
+"server",
+2762,
+"n",
+"сервер",
+"server",
+[
+"The *server* is down.",
+"The files are on the *server*."
+]
+],
+[
+"structural",
+2763,
+"adj",
+"структурный",
+"tuzilmaviy, strukturaviy",
+[
+"The building has *structural* problems.",
+"We need *structural* changes."
+]
+],
+[
+"website",
+2764,
+"n",
+"веб-сайт",
+"veb-sayt",
+[
+"Visit our *website* for more information.",
+"The company has a new *website*."
+]
+],
+[
+"fool",
+2765,
+"n",
+"дурак, глупец",
+"ahmoq, tentak",
+[
+"Don't be a *fool*.",
+"He made a *fool* of himself."
+]
+],
+[
+"alongside",
+2766,
+"prep",
+"рядом с, вдоль",
+"yonida, bo‘ylab",
+[
+"A car stopped *alongside* us.",
+"She works *alongside* her husband."
+]
+],
+[
+"unite",
+2767,
+"v",
+"объединять(ся)",
+"birlashmoq, birlashtirmoq",
+[
+"We must *unite* against this problem.",
+"The two groups *united*."
+]
+],
+[
+"gently",
+2768,
+"adv",
+"нежно, осторожно",
+"muloyimlik bilan, ohista",
+[
+"She *gently* touched his hand.",
+"Close the door *gently*."
+]
+],
+[
+"compute",
+2769,
+"v",
+"вычислять",
+"hisoblamoq",
+[
+"The program *computes* the total.",
+"We *computed* the cost of the trip."
+]
+],
+[
+"wipe",
+2770,
+"v",
+"вытирать",
+"artmoq",
+[
+"*Wipe* the table, please.",
+"She *wiped* her eyes."
+]
+],
+[
+"weird",
+2771,
+"adj",
+"странный, чудной",
+"g‘alati, tushunarsiz",
+[
+"That's a *weird* idea.",
+"I had a *weird* dream."
+]
+],
+[
+"gaze",
+2772,
+"v",
+"пристально смотреть, глядеть",
+"tikilmoq, termilmoq",
+[
+"She *gazed* at the stars.",
+"He *gazed* out of the window."
+]
+],
+[
+"fade",
+2773,
+"v",
+"выцветать, угасать",
+"rangi o‘chmoq, so‘nmoq",
+[
+"The colors *faded* in the sun.",
+"The music slowly *faded*."
+]
+],
+[
+"cough",
+2774,
+"n",
+"кашель",
+"yo‘tal",
+[
+"I have a bad *cough*.",
+"This medicine is good for a *cough*."
+]
+],
+[
+"hypothesis",
+2775,
+"n",
+"гипотеза",
+"gipoteza, faraz",
+[
+"We tested the *hypothesis*.",
+"It is only a *hypothesis*."
+]
+],
+[
+"royal",
+2776,
+"adj",
+"королевский",
+"qirollik, shohona",
+[
+"The *royal* family lives in the palace.",
+"It was a *royal* wedding."
+]
+],
+[
+"theoretical",
+2777,
+"adj",
+"теоретический",
+"nazariy",
+[
+"It is a *theoretical* question.",
+"He has *theoretical* knowledge but no experience."
+]
+],
+[
+"curtain",
+2778,
+"n",
+"занавеска, штора",
+"parda",
+[
+"Close the *curtains*, please.",
+"The *curtains* are blue."
+]
+],
+[
+"mayor",
+2779,
+"n",
+"мэр",
+"shahar hokimi, mer",
+[
+"The *mayor* opened the new school.",
+"She was elected *mayor*."
+]
+],
+[
+"darkness",
+2780,
+"n",
+"темнота",
+"qorong‘ilik, zulmat",
+[
+"The room was in *darkness*.",
+"We walked home in the *darkness*."
+]
+],
+[
+"aunt",
+2781,
+"n",
+"тётя",
+"xola, amma",
+[
+"My *aunt* lives in Kazan.",
+"I visited my *aunt* last week."
+]
+],
+[
+"tournament",
+2782,
+"n",
+"турнир",
+"turnir, musobaqa",
+[
+"She won the tennis *tournament*.",
+"The *tournament* starts on Monday."
+]
+],
+[
+"registration",
+2783,
+"n",
+"регистрация",
+"ro‘yxatdan o‘tish",
+[
+"*Registration* starts at nine.",
+"Fill in the *registration* form."
+]
+],
+[
+"fragment",
+2784,
+"n",
+"фрагмент, обломок",
+"parcha, bo‘lak",
+[
+"I found a *fragment* of glass.",
+"She read a *fragment* of the letter."
+]
+],
+[
+"listener",
+2785,
+"n",
+"слушатель",
+"tinglovchi",
+[
+"She is a good *listener*.",
+"The radio program has many *listeners*."
+]
+],
+[
+"immigration",
+2786,
+"n",
+"иммиграция",
+"immigratsiya",
+[
+"*Immigration* is a hot topic.",
+"We went through *immigration* at the airport."
+]
+],
+[
+"tender",
+2787,
+"adj",
+"нежный, мягкий",
+"nozik, yumshoq",
+[
+"The meat is very *tender*.",
+"She gave him a *tender* look."
+]
+],
+[
+"density",
+2788,
+"n",
+"плотность",
+"zichlik",
+[
+"The population *density* is high in the city.",
+"What is the *density* of water?"
+]
+],
+[
+"ugly",
+2789,
+"adj",
+"некрасивый, уродливый",
+"xunuk, badbashara",
+[
+"What an *ugly* building!",
+"It was an *ugly* situation."
+]
+],
+[
+"module",
+2790,
+"n",
+"модуль",
+"modul",
+[
+"The course has six *modules*.",
+"This *module* is about grammar."
+]
+],
+[
+"faithfully",
+2791,
+"adv",
+"верно, преданно",
+"sadoqat bilan, ishonch bilan",
+[
+"He served the company *faithfully*.",
+"Yours *faithfully*, Aziz Karimov."
+]
+],
+[
+"autumn",
+2792,
+"n",
+"осень",
+"kuz",
+[
+"My birthday is in *autumn*.",
+"The leaves fall in *autumn*."
+],
+"🍂"
+],
+[
+"cheek",
+2793,
+"n",
+"щека",
+"yonoq",
+[
+"The mother kissed her son on the *cheek*.",
+"Her *cheeks* were red from the cold."
+]
+],
+[
+"attachment",
+2794,
+"n",
+"вложение (к письму); привязанность",
+"ilova (xatga); bog‘liqlik",
+[
+"Open the *attachment* in the email.",
+"The child has a strong *attachment* to her mother."
+]
+],
+[
+"holder",
+2795,
+"n",
+"держатель, владелец",
+"egasi, ushlagich",
+[
+"She is the world record *holder*.",
+"Put the pens in the *holder*."
+]
+],
+[
+"solar",
+2796,
+"adj",
+"солнечный",
+"quyosh, quyoshga oid",
+[
+"The house uses *solar* energy.",
+"We have *solar* panels on the roof."
+]
+],
+[
+"grin",
+2797,
+"v",
+"широко улыбаться, ухмыляться",
+"tirjaymoq, keng jilmaymoq",
+[
+"He *grinned* at me.",
+"The boy *grinned* with joy."
+]
+],
+[
+"rose",
+2798,
+"n",
+"роза",
+"atirgul",
+[
+"He gave her a red *rose*.",
+"The *roses* in the garden are beautiful."
+]
+],
+[
+"noun",
+2799,
+"n",
+"существительное",
+"ot (so‘z turkumi)",
+[
+"\"Book\" is a *noun*.",
+"Find the *nouns* in this sentence."
+]
+],
+[
+"fortunate",
+2800,
+"adj",
+"удачливый, счастливый",
+"omadli, baxtli",
+[
+"We were *fortunate* to find a hotel.",
+"She is *fortunate* to have such friends."
+]
+],
+[
+"alright",
+2801,
+"adj",
+"в порядке, хорошо",
+"joyida, yaxshi",
+[
+"Are you *alright*?",
+"Everything will be *alright*."
+]
+],
+[
+"lazy",
+2802,
+"adj",
+"ленивый",
+"dangasa, yalqov",
+[
+"My cat is very *lazy*.",
+"Don't be so *lazy*!"
+]
+],
+[
+"hello",
+2803,
+"int",
+"привет, здравствуйте",
+"salom, assalomu alaykum",
+[
+"*Hello*, how are you?",
+"Say *hello* to your parents."
+]
+],
+[
+"hunger",
+2804,
+"n",
+"голод",
+"ochlik",
+[
+"Many people die of *hunger*.",
+"I felt a strong *hunger*."
+]
+],
+[
+"insure",
+2805,
+"v",
+"страховать",
+"sug‘urta qilmoq",
+[
+"We *insured* the house against fire.",
+"Is your car *insured*?"
+]
+],
+[
+"ashamed",
+2806,
+"adj",
+"пристыженный (be ashamed — стыдиться)",
+"uyalgan (be ashamed — uyalmoq)",
+[
+"I'm *ashamed* of what I did.",
+"You should be *ashamed* of yourself."
+]
+],
+[
+"found",
+2807,
+"v",
+"основывать, учреждать",
+"asos solmoq, tashkil etmoq",
+[
+"The company was *founded* in 1990.",
+"He *founded* a school for poor children."
+]
+],
+[
+"blog",
+2808,
+"n",
+"блог",
+"blog",
+[
+"She writes a *blog* about travel.",
+"I read his *blog* every week."
+]
+],
+[
+"thirst",
+2809,
+"n",
+"жажда",
+"tashnalik, chanqoq",
+[
+"I have a terrible *thirst*.",
+"He has a *thirst* for knowledge."
+]
+]
+]

@@ -82,6 +82,12 @@ function Lesson() {
                 <SayButton text={card.example} />
               </div>
             )}
+            {card.example2 && (
+              <div className="mt-2 flex items-center justify-between gap-3 rounded-xl bg-[var(--bg)] p-3">
+                <Sentence text={card.example2} className="font-serif text-lg" />
+                <SayButton text={card.example2} />
+              </div>
+            )}
           </div>
           <button className="btn mt-4 w-full" autoFocus onClick={() => setStep(step + 1)}>
             {step + 1 === n ? t("lesson_check") : t("next")}

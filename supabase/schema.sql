@@ -21,8 +21,10 @@ create table public.words (
   level text not null default 'A1',
   uz text not null,
   ru text not null,
-  example text not null default ''
+  example text not null default '',
+  example2 text not null default ''
 );
+alter table public.words add column if not exists example2 text not null default '';
 create index words_rank_idx on public.words (rank);
 
 create table public.user_words (

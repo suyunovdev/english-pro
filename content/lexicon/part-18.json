@@ -1,0 +1,1109 @@
+[
+[
+"religion",
+1701,
+"n",
+"религия",
+"din",
+[
+"What is your *religion*?",
+"*Religion* is important to many people."
+]
+],
+[
+"employer",
+1702,
+"n",
+"работодатель",
+"ish beruvchi",
+[
+"My *employer* is a big company.",
+"The *employer* pays for the training."
+]
+],
+[
+"reject",
+1703,
+"v",
+"отклонять, отвергать",
+"rad etmoq",
+[
+"They *rejected* our plan.",
+"She *rejected* his offer."
+]
+],
+[
+"latter",
+1704,
+"adj",
+"последний (из двух)",
+"so‘nggi, keyingisi (ikkisidan)",
+[
+"I prefer the *latter* option.",
+"In the *latter* part of the year sales went up."
+]
+],
+[
+"plate",
+1705,
+"n",
+"тарелка",
+"likopcha, tarelka",
+[
+"Put the food on the *plate*.",
+"I broke a *plate*."
+]
+],
+[
+"ban",
+1706,
+"v",
+"запрещать",
+"taqiqlamoq",
+[
+"Smoking is *banned* in restaurants.",
+"The school *banned* phones in class."
+]
+],
+[
+"steal",
+1707,
+"v",
+"красть",
+"o‘g‘irlamoq",
+[
+"Someone *stole* my bike.",
+"He *steals* from shops."
+]
+],
+[
+"protest",
+1708,
+"n",
+"протест",
+"norozilik, e’tiroz",
+[
+"There was a *protest* against the new law.",
+"The students held a *protest*."
+]
+],
+[
+"index",
+1709,
+"n",
+"индекс; указатель",
+"indeks; ko‘rsatkich",
+[
+"Look for the word in the *index*.",
+"The price *index* went up."
+]
+],
+[
+"sad",
+1710,
+"adj",
+"грустный, печальный",
+"g‘amgin, xafa",
+[
+"Why are you so *sad*?",
+"It was a *sad* film."
+],
+"😢"
+],
+[
+"frequently",
+1711,
+"adv",
+"часто",
+"tez-tez, ko‘pincha",
+[
+"I *frequently* visit my parents.",
+"Buses run *frequently*."
+]
+],
+[
+"circle",
+1712,
+"n",
+"круг",
+"doira, aylana",
+[
+"Draw a *circle*.",
+"We sat in a *circle*."
+]
+],
+[
+"helpful",
+1713,
+"adj",
+"полезный, готовый помочь",
+"foydali, yordamga tayyor",
+[
+"Your advice was very *helpful*.",
+"The staff were *helpful*."
+]
+],
+[
+"command",
+1714,
+"n",
+"команда, приказ",
+"buyruq, komanda",
+[
+"The dog knows the *command* \"sit\".",
+"He gave the *command* to start."
+]
+],
+[
+"attractive",
+1715,
+"adj",
+"привлекательный",
+"jozibali, chiroyli",
+[
+"She is a very *attractive* woman.",
+"It is an *attractive* offer."
+]
+],
+[
+"sick",
+1716,
+"adj",
+"больной",
+"kasal, bemor",
+[
+"I feel *sick*.",
+"My son is *sick* today."
+],
+"🤒"
+],
+[
+"impression",
+1717,
+"n",
+"впечатление",
+"taassurot",
+[
+"He made a good *impression* on me.",
+"My first *impression* was wrong."
+]
+],
+[
+"unable",
+1718,
+"adj",
+"неспособный",
+"qodir emas, qila olmaydigan",
+[
+"I was *unable* to come.",
+"She is *unable* to walk."
+]
+],
+[
+"joke",
+1719,
+"n",
+"шутка, анекдот",
+"hazil, latifa",
+[
+"He told a funny *joke*.",
+"It was only a *joke*."
+]
+],
+[
+"sky",
+1720,
+"n",
+"небо",
+"osmon",
+[
+"The *sky* is blue.",
+"There are no clouds in the *sky*."
+]
+],
+[
+"column",
+1721,
+"n",
+"колонна; столбец, колонка",
+"ustun; kolonka",
+[
+"The building has tall *columns*.",
+"Look at the first *column* of the table."
+]
+],
+[
+"electronic",
+1722,
+"adj",
+"электронный",
+"elektron",
+[
+"I read *electronic* books.",
+"The shop sells *electronic* devices."
+]
+],
+[
+"impose",
+1723,
+"v",
+"налагать, навязывать",
+"yuklamoq, majburlamoq",
+[
+"The government *imposed* a new tax.",
+"Don't *impose* your opinion on me."
+]
+],
+[
+"criminal",
+1724,
+"n",
+"преступник",
+"jinoyatchi",
+[
+"The police caught the *criminal*.",
+"He is a dangerous *criminal*."
+]
+],
+[
+"besides",
+1725,
+"prep",
+"кроме, помимо",
+"-dan tashqari, yana",
+[
+"*Besides* English, she speaks French.",
+"I don't want to go; *besides*, it is too late."
+]
+],
+[
+"properly",
+1726,
+"adv",
+"правильно, как следует",
+"to‘g‘ri, yaxshilab",
+[
+"The machine doesn't work *properly*.",
+"Sit *properly*!"
+]
+],
+[
+"ancient",
+1727,
+"adj",
+"древний",
+"qadimiy",
+[
+"Samarkand is an *ancient* city.",
+"We saw *ancient* buildings."
+]
+],
+[
+"coast",
+1728,
+"n",
+"побережье, берег",
+"sohil, qirg‘oq",
+[
+"We drove along the *coast*.",
+"The town is on the *coast*."
+]
+],
+[
+"ill",
+1729,
+"adj",
+"больной",
+"kasal",
+[
+"She is *ill* today.",
+"He was *ill* for a week."
+],
+"🤒"
+],
+[
+"kick",
+1730,
+"v",
+"бить ногой, пинать",
+"tepmoq",
+[
+"He *kicked* the ball.",
+"Don't *kick* the door."
+]
+],
+[
+"closely",
+1731,
+"adv",
+"близко, внимательно",
+"yaqindan, diqqat bilan",
+[
+"Look *closely* at the picture.",
+"We work *closely* with them."
+]
+],
+[
+"multiple",
+1732,
+"adj",
+"многочисленный, множественный",
+"ko‘p sonli, bir nechta",
+[
+"He has *multiple* jobs.",
+"There are *multiple* ways to do it."
+]
+],
+[
+"yield",
+1733,
+"v",
+"приносить (результат, урожай); уступать",
+"bermoq (natija, hosil); yo‘l bermoq",
+[
+"The farm *yields* a lot of fruit.",
+"The research *yielded* good results."
+]
+],
+[
+"via",
+1734,
+"prep",
+"через, посредством",
+"orqali",
+[
+"We flew to Tashkent *via* Samarkand.",
+"I sent the file *via* email."
+]
+],
+[
+"legislation",
+1735,
+"n",
+"законодательство",
+"qonunchilik",
+[
+"The government passed new *legislation*.",
+"There is *legislation* against smoking."
+]
+],
+[
+"county",
+1736,
+"n",
+"графство, округ",
+"okrug, graflik",
+[
+"They live in a small *county*.",
+"It is the largest *county* in the state."
+]
+],
+[
+"unlike",
+1737,
+"prep",
+"в отличие от",
+"-dan farqli o‘laroq",
+[
+"*Unlike* his brother, he is quiet.",
+"*Unlike* me, she likes winter."
+]
+],
+[
+"mobile",
+1738,
+"adj",
+"мобильный",
+"mobil",
+[
+"I lost my *mobile* phone.",
+"It is a *mobile* shop."
+]
+],
+[
+"assistant",
+1739,
+"n",
+"помощник, ассистент",
+"yordamchi, assistent",
+[
+"She works as a shop *assistant*.",
+"My *assistant* will call you."
+]
+],
+[
+"implement",
+1740,
+"v",
+"осуществлять, внедрять",
+"amalga oshirmoq, joriy etmoq",
+[
+"We will *implement* the plan next year.",
+"The school *implemented* new rules."
+]
+],
+[
+"chart",
+1741,
+"n",
+"диаграмма, график",
+"diagramma, jadval",
+[
+"Look at the *chart* on page five.",
+"The *chart* shows sales by month."
+],
+"📊"
+],
+[
+"attach",
+1742,
+"v",
+"прикреплять, присоединять",
+"biriktirmoq, ilova qilmoq",
+[
+"I *attached* the file to the email.",
+"*Attach* your photo to the form."
+]
+],
+[
+"hell",
+1743,
+"n",
+"ад",
+"do‘zax",
+[
+"It was *hell* to work there.",
+"The trip was *hell*."
+]
+],
+[
+"everywhere",
+1744,
+"adv",
+"везде, всюду",
+"hamma joyda",
+[
+"I looked *everywhere* for my keys.",
+"There are flowers *everywhere*."
+]
+],
+[
+"advise",
+1745,
+"v",
+"советовать",
+"maslahat bermoq",
+[
+"The doctor *advised* me to rest.",
+"I *advise* you to wait."
+]
+],
+[
+"household",
+1746,
+"n",
+"домохозяйство, семья",
+"xonadon, oila",
+[
+"Most *households* have a TV.",
+"It is a large *household*."
+]
+],
+[
+"acknowledge",
+1747,
+"v",
+"признавать; подтверждать",
+"tan olmoq; tasdiqlamoq",
+[
+"He *acknowledged* his mistake.",
+"She *acknowledged* my letter."
+]
+],
+[
+"reward",
+1748,
+"n",
+"награда, вознаграждение",
+"mukofot, taqdirlash",
+[
+"There is a *reward* for finding the dog.",
+"Hard work brings its own *reward*."
+]
+],
+[
+"east",
+1749,
+"n",
+"восток",
+"sharq",
+[
+"The sun rises in the *east*.",
+"They live in the *east* of the country."
+]
+],
+[
+"hat",
+1750,
+"n",
+"шляпа, шапка",
+"shlyapa, bosh kiyim",
+[
+"He wears a black *hat*.",
+"Put on your *hat*, it is cold."
+],
+"🧢"
+],
+[
+"academic",
+1751,
+"adj",
+"академический, учебный",
+"akademik, o‘quv",
+[
+"The *academic* year starts in September.",
+"She has good *academic* results."
+]
+],
+[
+"voter",
+1752,
+"n",
+"избиратель",
+"saylovchi",
+[
+"Many *voters* came to vote.",
+"The *voters* chose a new leader."
+]
+],
+[
+"meanwhile",
+1753,
+"adv",
+"тем временем",
+"shu orada, bu paytda",
+[
+"I cooked dinner. *Meanwhile*, he cleaned the room.",
+"*Meanwhile*, the rain stopped."
+]
+],
+[
+"furthermore",
+1754,
+"adv",
+"кроме того, более того",
+"bundan tashqari, qolaversa",
+[
+"The hotel is cheap. *Furthermore*, it is near the sea.",
+"*Furthermore*, we need more time."
+]
+],
+[
+"accuse",
+1755,
+"v",
+"обвинять",
+"ayblamoq",
+[
+"They *accused* him of lying.",
+"She was *accused* of stealing."
+]
+],
+[
+"scientific",
+1756,
+"adj",
+"научный",
+"ilmiy",
+[
+"It is a *scientific* fact.",
+"He wrote a *scientific* article."
+]
+],
+[
+"wage",
+1757,
+"n",
+"заработная плата",
+"ish haqi, maosh",
+[
+"The workers want a higher *wage*.",
+"The minimum *wage* went up."
+]
+],
+[
+"absence",
+1758,
+"n",
+"отсутствие",
+"yo‘qlik, kelmaslik",
+[
+"Nobody noticed his *absence*.",
+"In the *absence* of the manager, I make decisions."
+]
+],
+[
+"construct",
+1759,
+"v",
+"строить, сооружать",
+"qurmoq, barpo etmoq",
+[
+"They *constructed* a new bridge.",
+"The house was *constructed* in 1950."
+]
+],
+[
+"remark",
+1760,
+"n",
+"замечание",
+"fikr, mulohaza",
+[
+"She made a funny *remark*.",
+"His *remark* hurt me."
+]
+],
+[
+"medicine",
+1761,
+"n",
+"лекарство; медицина",
+"dori; tibbiyot",
+[
+"Take this *medicine* twice a day.",
+"She studies *medicine*."
+],
+"💊"
+],
+[
+"professor",
+1762,
+"n",
+"профессор",
+"professor",
+[
+"He is a *professor* of history.",
+"The *professor* gave a lecture."
+]
+],
+[
+"rare",
+1763,
+"adj",
+"редкий",
+"kamyob, noyob",
+[
+"This bird is very *rare*.",
+"It is *rare* to see snow here."
+]
+],
+[
+"intention",
+1764,
+"n",
+"намерение",
+"niyat, maqsad",
+[
+"I have no *intention* of leaving.",
+"Her *intentions* were good."
+]
+],
+[
+"dozen",
+1765,
+"n",
+"дюжина",
+"o‘n ikki dona, dyujina",
+[
+"I bought a *dozen* eggs.",
+"We have a *dozen* questions."
+]
+],
+[
+"settlement",
+1766,
+"n",
+"поселение; соглашение",
+"aholi punkti; kelishuv",
+[
+"It is a small *settlement* in the mountains.",
+"They reached a *settlement*."
+]
+],
+[
+"gap",
+1767,
+"n",
+"разрыв, промежуток, пробел",
+"bo‘shliq, oraliq, farq",
+[
+"There is a *gap* between the two houses.",
+"The *gap* between rich and poor is growing."
+]
+],
+[
+"widely",
+1768,
+"adv",
+"широко",
+"keng",
+[
+"English is *widely* spoken.",
+"The book is *widely* read."
+]
+],
+[
+"minimum",
+1769,
+"adj",
+"минимальный",
+"eng kam, minimal",
+[
+"The *minimum* age is eighteen.",
+"What is the *minimum* price?"
+]
+],
+[
+"northern",
+1770,
+"adj",
+"северный",
+"shimoliy",
+[
+"They live in the *northern* part of the country.",
+"*Northern* winters are cold."
+]
+],
+[
+"estate",
+1771,
+"n",
+"имение, недвижимость",
+"mulk, ko‘chmas mulk",
+[
+"He works in real *estate*.",
+"The family owns a large *estate*."
+]
+],
+[
+"equally",
+1772,
+"adv",
+"одинаково, поровну",
+"teng, bir xilda",
+[
+"We shared the money *equally*.",
+"Both answers are *equally* good."
+]
+],
+[
+"expose",
+1773,
+"v",
+"подвергать; раскрывать",
+"ta’sirga qo‘ymoq; fosh qilmoq",
+[
+"Don't *expose* your skin to the sun.",
+"The newspaper *exposed* the truth."
+]
+],
+[
+"alive",
+1774,
+"adj",
+"живой",
+"tirik",
+[
+"Is the bird still *alive*?",
+"My grandmother is still *alive*."
+]
+],
+[
+"shut",
+1775,
+"v",
+"закрывать",
+"yopmoq",
+[
+"*Shut* the door, please.",
+"The shop *shuts* at six."
+]
+],
+[
+"victory",
+1776,
+"n",
+"победа",
+"g‘alaba",
+[
+"It was a great *victory* for our team.",
+"We celebrated the *victory*."
+]
+],
+[
+"resolve",
+1777,
+"v",
+"решать, разрешать",
+"hal qilmoq, yechmoq",
+[
+"We *resolved* the problem.",
+"They *resolved* their differences."
+]
+],
+[
+"critic",
+1778,
+"n",
+"критик",
+"tanqidchi",
+[
+"He is a film *critic*.",
+"The *critics* liked the book."
+]
+],
+[
+"variable",
+1779,
+"n",
+"переменная",
+"o‘zgaruvchi",
+[
+"Price is an important *variable*.",
+"There are many *variables* in this plan."
+]
+],
+[
+"enormous",
+1780,
+"adj",
+"огромный",
+"ulkan, juda katta",
+[
+"They live in an *enormous* house.",
+"It was an *enormous* mistake."
+]
+],
+[
+"sweet",
+1781,
+"adj",
+"сладкий; милый",
+"shirin; yoqimli",
+[
+"This tea is too *sweet*.",
+"What a *sweet* child!"
+]
+],
+[
+"permanent",
+1782,
+"adj",
+"постоянный",
+"doimiy",
+[
+"I am looking for a *permanent* job.",
+"This is my *permanent* address."
+]
+],
+[
+"emotion",
+1783,
+"n",
+"эмоция, чувство",
+"his-tuyg‘u, hissiyot",
+[
+"She showed no *emotion*.",
+"Love is a strong *emotion*."
+]
+],
+[
+"pursue",
+1784,
+"v",
+"преследовать; добиваться, заниматься",
+"ta’qib qilmoq; intilmoq",
+[
+"She wants to *pursue* a career in law.",
+"The police *pursued* the car."
+]
+],
+[
+"tall",
+1785,
+"adj",
+"высокий",
+"baland bo‘yli, baland",
+[
+"My brother is very *tall*.",
+"It is a *tall* building."
+]
+],
+[
+"urge",
+1786,
+"v",
+"убеждать, настоятельно советовать",
+"undamoq, da’vat qilmoq",
+[
+"I *urge* you to see a doctor.",
+"She *urged* him to stay."
+]
+],
+[
+"enemy",
+1787,
+"n",
+"враг",
+"dushman",
+[
+"He has no *enemies*.",
+"The *enemy* attacked at night."
+]
+],
+[
+"appoint",
+1788,
+"v",
+"назначать",
+"tayinlamoq",
+[
+"They *appointed* a new manager.",
+"She was *appointed* head of the school."
+]
+],
+[
+"milk",
+1789,
+"n",
+"молоко",
+"sut",
+[
+"I drink *milk* every morning.",
+"Would you like *milk* in your tea?"
+],
+"🥛"
+],
+[
+"talent",
+1790,
+"n",
+"талант",
+"iste’dod, qobiliyat",
+[
+"She has a *talent* for music.",
+"He is a young man of great *talent*."
+]
+],
+[
+"smell",
+1791,
+"v",
+"пахнуть; нюхать",
+"hidlanmoq; hidlamoq",
+[
+"The flowers *smell* nice.",
+"I can *smell* coffee."
+]
+],
+[
+"prior",
+1792,
+"adj",
+"предшествующий, предварительный",
+"oldingi, avvalgi",
+[
+"I have a *prior* meeting.",
+"No *prior* experience is needed."
+]
+],
+[
+"priority",
+1793,
+"n",
+"приоритет",
+"ustuvorlik, birinchi o‘rindagi ish",
+[
+"My family is my first *priority*.",
+"Safety is our top *priority*."
+]
+],
+[
+"online",
+1794,
+"adj",
+"онлайн, в интернете",
+"onlayn, internetda",
+[
+"I do my shopping *online*.",
+"It is an *online* course."
+]
+],
+[
+"phrase",
+1795,
+"n",
+"фраза, выражение",
+"ibora, jumla",
+[
+"Learn this useful *phrase*.",
+"What does this *phrase* mean?"
+]
+],
+[
+"pilot",
+1796,
+"n",
+"пилот, лётчик",
+"uchuvchi, pilot",
+[
+"He is a *pilot*.",
+"The *pilot* landed the plane safely."
+]
+],
+[
+"stable",
+1797,
+"adj",
+"стабильный, устойчивый",
+"barqaror, mustahkam",
+[
+"The prices are *stable*.",
+"He has a *stable* job."
+]
+],
+[
+"merely",
+1798,
+"adv",
+"просто, всего лишь",
+"shunchaki, faqat",
+[
+"I *merely* asked a question.",
+"It is *merely* a suggestion."
+]
+],
+[
+"resolution",
+1799,
+"n",
+"решение; резолюция",
+"qaror; rezolyutsiya",
+[
+"My New Year's *resolution* is to read more.",
+"The meeting passed a *resolution*."
+]
+],
+[
+"communicate",
+1800,
+"v",
+"общаться, сообщать",
+"muloqot qilmoq, yetkazmoq",
+[
+"We *communicate* by email.",
+"It is hard to *communicate* without a common language."
+]
+]
+]

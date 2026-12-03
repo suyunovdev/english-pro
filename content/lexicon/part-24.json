@@ -1,0 +1,1107 @@
+[
+[
+"apologize",
+2301,
+"v",
+"извиняться",
+"kechirim so‘ramoq, uzr so‘ramoq",
+[
+"You should *apologize* to her.",
+"I *apologize* for being late."
+]
+],
+[
+"approval",
+2302,
+"n",
+"одобрение",
+"ma’qullash, rozilik",
+[
+"I need my boss's *approval*.",
+"The plan got *approval* yesterday."
+]
+],
+[
+"grab",
+2303,
+"v",
+"хватать",
+"ushlab olmoq, changallamoq",
+[
+"He *grabbed* my arm.",
+"*Grab* your coat and let's go."
+]
+],
+[
+"entitle",
+2304,
+"v",
+"давать право",
+"huquq bermoq",
+[
+"The ticket *entitles* you to a free drink.",
+"You are *entitled* to a holiday."
+]
+],
+[
+"lend",
+2305,
+"v",
+"давать взаймы, одалживать (кому-то)",
+"qarzga bermoq, vaqtincha bermoq",
+[
+"Can you *lend* me your car?",
+"I *lent* him ten dollars."
+]
+],
+[
+"involvement",
+2306,
+"n",
+"участие, вовлечённость",
+"ishtirok, aralashuv",
+[
+"Thank you for your *involvement* in the project.",
+"He denied any *involvement*."
+]
+],
+[
+"exposure",
+2307,
+"n",
+"воздействие; разоблачение",
+"ta’sir ostida qolish; fosh etish",
+[
+"Avoid long *exposure* to the sun.",
+"The *exposure* of the truth shocked everyone."
+]
+],
+[
+"conventional",
+2308,
+"adj",
+"обычный, традиционный",
+"odatiy, an’anaviy",
+[
+"She has *conventional* views.",
+"It is a *conventional* method."
+]
+],
+[
+"digital",
+2309,
+"adj",
+"цифровой",
+"raqamli",
+[
+"I have a *digital* camera.",
+"We live in a *digital* world."
+]
+],
+[
+"translate",
+2310,
+"v",
+"переводить (письменно)",
+"tarjima qilmoq",
+[
+"Can you *translate* this letter?",
+"The book was *translated* into Russian."
+]
+],
+[
+"edit",
+2311,
+"v",
+"редактировать",
+"tahrir qilmoq",
+[
+"I need to *edit* my essay.",
+"She *edits* a magazine."
+]
+],
+[
+"formation",
+2312,
+"n",
+"формирование, образование",
+"shakllanish, tashkil topish",
+[
+"The *formation* of a new team takes time.",
+"We studied the *formation* of clouds."
+]
+],
+[
+"deposit",
+2313,
+"n",
+"задаток, вклад",
+"garov puli, omonat",
+[
+"We paid a *deposit* for the flat.",
+"I made a *deposit* at the bank."
+]
+],
+[
+"pleasant",
+2314,
+"adj",
+"приятный",
+"yoqimli",
+[
+"We had a *pleasant* evening.",
+"She has a *pleasant* voice."
+]
+],
+[
+"overseas",
+2315,
+"adv",
+"за границей, за рубежом",
+"chet elda, xorijda",
+[
+"He works *overseas*.",
+"We have many *overseas* customers."
+]
+],
+[
+"advocate",
+2316,
+"v",
+"выступать за, отстаивать",
+"yoqlab chiqmoq, himoya qilmoq",
+[
+"She *advocates* healthy eating.",
+"They *advocate* a change in the law."
+]
+],
+[
+"establishment",
+2317,
+"n",
+"учреждение, заведение; создание",
+"muassasa; tashkil etish",
+[
+"It is an educational *establishment*.",
+"The *establishment* of the company took a year."
+]
+],
+[
+"summary",
+2318,
+"n",
+"краткое изложение, резюме",
+"qisqacha bayon, xulosa",
+[
+"Write a *summary* of the text.",
+"Here is a *summary* of the news."
+]
+],
+[
+"rough",
+2319,
+"adj",
+"грубый, неровный; приблизительный",
+"dag‘al, notekis; taxminiy",
+[
+"The road is *rough*.",
+"Give me a *rough* idea of the price."
+]
+],
+[
+"pen",
+2320,
+"n",
+"ручка",
+"ruchka, qalam",
+[
+"Can I borrow your *pen*?",
+"I need a *pen* and paper."
+],
+"🖊️"
+],
+[
+"recovery",
+2321,
+"n",
+"выздоровление, восстановление",
+"sog‘ayish, tiklanish",
+[
+"She made a quick *recovery*.",
+"The economic *recovery* is slow."
+]
+],
+[
+"seal",
+2322,
+"v",
+"запечатывать, закрывать",
+"muhrlamoq, yopmoq",
+[
+"*Seal* the envelope.",
+"The box was *sealed* with tape."
+]
+],
+[
+"tube",
+2323,
+"n",
+"трубка, тюбик",
+"naycha, tyubik",
+[
+"I bought a *tube* of toothpaste.",
+"The doctor put a *tube* in his arm."
+]
+],
+[
+"tower",
+2324,
+"n",
+"башня",
+"minora",
+[
+"The *tower* is very high.",
+"We climbed the old *tower*."
+],
+"🗼"
+],
+[
+"characterize",
+2325,
+"v",
+"характеризовать",
+"tavsiflamoq, xarakterlamoq",
+[
+"How would you *characterize* him?",
+"The city is *characterized* by its old streets."
+]
+],
+[
+"specify",
+2326,
+"v",
+"указывать, уточнять",
+"aniq ko‘rsatmoq, belgilamoq",
+[
+"Please *specify* the size you need.",
+"The contract *specifies* the price."
+]
+],
+[
+"exact",
+2327,
+"adj",
+"точный",
+"aniq, roppa-rosa",
+[
+"What is the *exact* time?",
+"I don't know the *exact* number."
+]
+],
+[
+"spin",
+2328,
+"v",
+"вращать(ся), крутить(ся)",
+"aylanmoq, aylantirmoq",
+[
+"The wheel *spins* fast.",
+"She *spun* around to look at me."
+]
+],
+[
+"operator",
+2329,
+"n",
+"оператор",
+"operator",
+[
+"Call the *operator* for help.",
+"He is a machine *operator*."
+]
+],
+[
+"infant",
+2330,
+"n",
+"младенец",
+"chaqaloq, go‘dak",
+[
+"She is holding an *infant*.",
+"*Infants* need a lot of sleep."
+]
+],
+[
+"dig",
+2331,
+"v",
+"копать",
+"kavlamoq, qazimoq",
+[
+"The dog is *digging* in the garden.",
+"They *dug* a deep hole."
+]
+],
+[
+"drag",
+2332,
+"v",
+"тащить, волочить",
+"sudramoq, tortmoq",
+[
+"He *dragged* the box across the floor.",
+"Don't *drag* your feet."
+]
+],
+[
+"mount",
+2333,
+"v",
+"устанавливать, монтировать; подниматься",
+"o‘rnatmoq; ko‘tarilmoq",
+[
+"He *mounted* the TV on the wall.",
+"She *mounted* the horse."
+]
+],
+[
+"wrap",
+2334,
+"v",
+"заворачивать",
+"o‘ramoq",
+[
+"Can you *wrap* this gift?",
+"She *wrapped* the baby in a blanket."
+]
+],
+[
+"anticipate",
+2335,
+"v",
+"ожидать, предвидеть",
+"kutmoq, oldindan ko‘rmoq",
+[
+"We *anticipate* a lot of visitors.",
+"I didn't *anticipate* any problems."
+]
+],
+[
+"dependent",
+2336,
+"adj",
+"зависимый",
+"qaram, bog‘liq",
+[
+"He is *dependent* on his parents.",
+"The country is *dependent* on oil."
+]
+],
+[
+"specialize",
+2337,
+"v",
+"специализироваться",
+"ixtisoslashmoq",
+[
+"She *specializes* in children's health.",
+"The shop *specializes* in old books."
+]
+],
+[
+"angle",
+2338,
+"n",
+"угол; точка зрения",
+"burchak; nuqtai nazar",
+[
+"The two lines form an *angle*.",
+"Look at the problem from a different *angle*."
+]
+],
+[
+"chicken",
+2339,
+"n",
+"курица, цыплёнок",
+"tovuq, jo‘ja",
+[
+"We had *chicken* for dinner.",
+"The *chickens* are in the yard."
+],
+"🐔"
+],
+[
+"anxiety",
+2340,
+"n",
+"тревога, беспокойство",
+"xavotir, tashvish",
+[
+"She felt *anxiety* before the exam.",
+"His *anxiety* grew."
+]
+],
+[
+"virus",
+2341,
+"n",
+"вирус",
+"virus",
+[
+"The *virus* spreads quickly.",
+"My computer has a *virus*."
+],
+"🦠"
+],
+[
+"precisely",
+2342,
+"adv",
+"точно, именно",
+"aniq, aynan",
+[
+"It is *precisely* six o'clock.",
+"That is *precisely* what I mean."
+]
+],
+[
+"rival",
+2343,
+"n",
+"соперник, конкурент",
+"raqib, raqobatchi",
+[
+"The two teams are old *rivals*.",
+"She beat her main *rival*."
+]
+],
+[
+"offense",
+2344,
+"n",
+"правонарушение; обида",
+"huquqbuzarlik; xafagarchilik",
+[
+"It is an *offense* to drive without a license.",
+"I meant no *offense*."
+]
+],
+[
+"detect",
+2345,
+"v",
+"обнаруживать, выявлять",
+"aniqlamoq, payqamoq",
+[
+"The test can *detect* the disease early.",
+"I *detected* a note of fear in his voice."
+]
+],
+[
+"teenager",
+2346,
+"n",
+"подросток",
+"o‘smir",
+[
+"My son is a *teenager*.",
+"*Teenagers* like this music."
+]
+],
+[
+"admire",
+2347,
+"v",
+"восхищаться",
+"qoyil qolmoq, hayratlanmoq",
+[
+"I *admire* her courage.",
+"We *admired* the view."
+]
+],
+[
+"moderate",
+2348,
+"adj",
+"умеренный",
+"mo‘tadil, o‘rtacha",
+[
+"The prices are *moderate*.",
+"He drinks a *moderate* amount of coffee."
+]
+],
+[
+"surgery",
+2349,
+"n",
+"операция, хирургия",
+"jarrohlik, operatsiya",
+[
+"He needs *surgery* on his knee.",
+"She is in *surgery* now."
+]
+],
+[
+"musician",
+2350,
+"n",
+"музыкант",
+"musiqachi",
+[
+"He is a talented *musician*.",
+"The *musicians* played all night."
+]
+],
+[
+"significance",
+2351,
+"n",
+"значение, важность",
+"ahamiyat, mohiyat",
+[
+"What is the *significance* of this date?",
+"The event has great *significance*."
+]
+],
+[
+"shower",
+2352,
+"n",
+"душ; ливень",
+"dush; jala",
+[
+"I take a *shower* every morning.",
+"There will be *showers* in the afternoon."
+],
+"🚿"
+],
+[
+"illegal",
+2353,
+"adj",
+"незаконный",
+"noqonuniy",
+[
+"It is *illegal* to park here.",
+"He was arrested for *illegal* trade."
+]
+],
+[
+"charity",
+2354,
+"n",
+"благотворительность, благотворительная организация",
+"xayriya, xayriya tashkiloti",
+[
+"She gives money to *charity*.",
+"He works for a children's *charity*."
+]
+],
+[
+"universal",
+2355,
+"adj",
+"всеобщий, универсальный",
+"umumiy, universal",
+[
+"Music is a *universal* language.",
+"It is a *universal* problem."
+]
+],
+[
+"cigarette",
+2356,
+"n",
+"сигарета",
+"sigaret",
+[
+"He smokes ten *cigarettes* a day.",
+"Can I have a *cigarette*?"
+]
+],
+[
+"constitute",
+2357,
+"v",
+"составлять, являться",
+"tashkil etmoq, hisoblanmoq",
+[
+"Women *constitute* half of the team.",
+"This *constitutes* a serious problem."
+]
+],
+[
+"adequate",
+2358,
+"adj",
+"достаточный, соответствующий",
+"yetarli, munosib",
+[
+"We have *adequate* food for the trip.",
+"The room is *adequate* for two people."
+]
+],
+[
+"consultant",
+2359,
+"n",
+"консультант",
+"maslahatchi, konsultant",
+[
+"She works as a business *consultant*.",
+"We hired a *consultant*."
+]
+],
+[
+"historian",
+2360,
+"n",
+"историк",
+"tarixchi",
+[
+"He is a famous *historian*.",
+"*Historians* study the past."
+]
+],
+[
+"cousin",
+2361,
+"n",
+"двоюродный брат, двоюродная сестра",
+"amakivachcha, xolavachcha",
+[
+"My *cousin* lives in Tashkent.",
+"I have five *cousins*."
+]
+],
+[
+"visual",
+2362,
+"adj",
+"визуальный, зрительный",
+"vizual, ko‘rishga oid",
+[
+"The film has great *visual* effects.",
+"I have a good *visual* memory."
+]
+],
+[
+"stupid",
+2363,
+"adj",
+"глупый",
+"ahmoq, nodon",
+[
+"It was a *stupid* mistake.",
+"Don't be *stupid*!"
+]
+],
+[
+"keen",
+2364,
+"adj",
+"увлечённый, стремящийся",
+"ishtiyoqli, qiziquvchan",
+[
+"She is *keen* on tennis.",
+"He is *keen* to learn."
+]
+],
+[
+"ethnic",
+2365,
+"adj",
+"этнический",
+"etnik",
+[
+"Many *ethnic* groups live in the city.",
+"I like *ethnic* food."
+]
+],
+[
+"twin",
+2366,
+"n",
+"близнец",
+"egizak",
+[
+"She has a *twin* sister.",
+"The *twins* look the same."
+]
+],
+[
+"clinical",
+2367,
+"adj",
+"клинический",
+"klinik",
+[
+"The drug is in *clinical* tests.",
+"She has *clinical* experience."
+]
+],
+[
+"eastern",
+2368,
+"adj",
+"восточный",
+"sharqiy",
+[
+"They live in the *eastern* part of the country.",
+"I like *eastern* food."
+]
+],
+[
+"forecast",
+2369,
+"n",
+"прогноз",
+"prognoz, bashorat",
+[
+"What is the weather *forecast* for tomorrow?",
+"The sales *forecast* is good."
+]
+],
+[
+"segment",
+2370,
+"n",
+"сегмент, часть",
+"segment, qism",
+[
+"This *segment* of the market is growing.",
+"Cut the orange into *segments*."
+]
+],
+[
+"custom",
+2371,
+"n",
+"обычай, традиция",
+"urf-odat, odat",
+[
+"It is a local *custom*.",
+"Every country has its own *customs*."
+]
+],
+[
+"adapt",
+2372,
+"v",
+"приспосабливать(ся), адаптировать",
+"moslashmoq, moslashtirmoq",
+[
+"Children *adapt* quickly.",
+"The book was *adapted* for the screen."
+]
+],
+[
+"sand",
+2373,
+"n",
+"песок",
+"qum",
+[
+"The children played in the *sand*.",
+"The *sand* on the beach is white."
+]
+],
+[
+"cap",
+2374,
+"n",
+"кепка, шапочка; крышка",
+"kepka, qalpoq; qopqoq",
+[
+"He wore a red *cap*.",
+"Put the *cap* back on the bottle."
+]
+],
+[
+"prompt",
+2375,
+"adj",
+"быстрый, незамедлительный",
+"tez, zudlik bilan",
+[
+"Thank you for your *prompt* reply.",
+"We need *prompt* action."
+]
+],
+[
+"charm",
+2376,
+"n",
+"обаяние, очарование",
+"joziba, maftunkorlik",
+[
+"He has a lot of *charm*.",
+"The old town has its own *charm*."
+]
+],
+[
+"react",
+2377,
+"v",
+"реагировать",
+"munosabat bildirmoq, reaksiya qilmoq",
+[
+"How did she *react* to the news?",
+"He *reacted* quickly."
+]
+],
+[
+"lecture",
+2378,
+"n",
+"лекция",
+"ma’ruza, leksiya",
+[
+"The *lecture* starts at ten.",
+"She gave a *lecture* on history."
+]
+],
+[
+"venture",
+2379,
+"n",
+"предприятие, начинание",
+"tashabbus, yangi ish",
+[
+"It is a new business *venture*.",
+"The *venture* was a success."
+]
+],
+[
+"compound",
+2380,
+"n",
+"соединение, смесь",
+"birikma, aralashma",
+[
+"Water is a *compound* of two elements.",
+"This chemical *compound* is dangerous."
+]
+],
+[
+"rescue",
+2381,
+"v",
+"спасать",
+"qutqarmoq",
+[
+"The firemen *rescued* the child.",
+"They *rescued* the cat from the tree."
+]
+],
+[
+"mess",
+2382,
+"n",
+"беспорядок",
+"tartibsizlik, betartiblik",
+[
+"Sorry, my room is a *mess*.",
+"Clean up this *mess*!"
+]
+],
+[
+"preference",
+2383,
+"n",
+"предпочтение",
+"afzal ko‘rish, tanlov",
+[
+"Do you have a *preference*?",
+"My *preference* is for tea."
+]
+],
+[
+"comprehensive",
+2384,
+"adj",
+"всесторонний, полный",
+"keng qamrovli, to‘liq",
+[
+"It is a *comprehensive* guide to the city.",
+"We did a *comprehensive* study."
+]
+],
+[
+"incentive",
+2385,
+"n",
+"стимул",
+"rag‘bat, stimul",
+[
+"Money is a strong *incentive*.",
+"There is no *incentive* to work harder."
+]
+],
+[
+"league",
+2386,
+"n",
+"лига",
+"liga",
+[
+"Our team plays in the first *league*.",
+"They won the *league* last year."
+]
+],
+[
+"dialog",
+2387,
+"n",
+"диалог",
+"dialog, muloqot",
+[
+"Read the *dialog* on page ten.",
+"We need a *dialog* between the two sides."
+]
+],
+[
+"cream",
+2388,
+"n",
+"сливки; крем",
+"qaymoq; krem",
+[
+"Would you like *cream* in your coffee?",
+"Put some *cream* on your hands."
+]
+],
+[
+"rapid",
+2389,
+"adj",
+"быстрый, стремительный",
+"tez, shiddatli",
+[
+"There was a *rapid* growth in sales.",
+"We need *rapid* action."
+]
+],
+[
+"cancel",
+2390,
+"v",
+"отменять",
+"bekor qilmoq",
+[
+"They *canceled* the meeting.",
+"The flight was *canceled*."
+]
+],
+[
+"regret",
+2391,
+"v",
+"сожалеть",
+"afsuslanmoq, pushaymon bo‘lmoq",
+[
+"I *regret* saying that.",
+"You won't *regret* it."
+]
+],
+[
+"dismiss",
+2392,
+"v",
+"увольнять; отклонять, отвергать",
+"ishdan bo‘shatmoq; rad etmoq",
+[
+"He was *dismissed* from his job.",
+"She *dismissed* the idea."
+]
+],
+[
+"margin",
+2393,
+"n",
+"поле (страницы); запас, разница",
+"hoshiya; farq, zaxira",
+[
+"Write your notes in the *margin*.",
+"We won by a small *margin*."
+]
+],
+[
+"beneath",
+2394,
+"prep",
+"под, ниже",
+"ostida, pastida",
+[
+"The cat slept *beneath* the table.",
+"The ground *beneath* our feet was wet."
+]
+],
+[
+"opponent",
+2395,
+"n",
+"противник, оппонент",
+"raqib, muxolif",
+[
+"She beat her *opponent*.",
+"He is an *opponent* of the plan."
+]
+],
+[
+"resist",
+2396,
+"v",
+"сопротивляться, противостоять",
+"qarshilik ko‘rsatmoq, chidamoq",
+[
+"I can't *resist* chocolate.",
+"They *resisted* the attack."
+]
+],
+[
+"capability",
+2397,
+"n",
+"способность, возможность",
+"qobiliyat, imkoniyat",
+[
+"She has the *capability* to lead a team.",
+"The phone has many *capabilities*."
+]
+],
+[
+"absolute",
+2398,
+"adj",
+"абсолютный, полный",
+"mutlaq, to‘liq",
+[
+"There was *absolute* silence.",
+"It is the *absolute* truth."
+]
+],
+[
+"correspond",
+2399,
+"v",
+"соответствовать; переписываться",
+"mos kelmoq; yozishmoq",
+[
+"The results *correspond* to our forecast.",
+"We *correspond* by email."
+]
+],
+[
+"stroke",
+2400,
+"n",
+"инсульт; удар; штрих",
+"insult; zarba; chiziq",
+[
+"He had a *stroke* last year.",
+"It was a *stroke* of luck."
+]
+]
+]

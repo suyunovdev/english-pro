@@ -1,0 +1,1112 @@
+[
+[
+"adviser",
+2201,
+"n",
+"советник, консультант",
+"maslahatchi",
+[
+"He is a financial *adviser*.",
+"The president listened to his *advisers*."
+]
+],
+[
+"stem",
+2202,
+"n",
+"стебель",
+"poya",
+[
+"The flower has a long *stem*.",
+"Cut the *stems* of the flowers."
+]
+],
+[
+"reverse",
+2203,
+"v",
+"менять на противоположное; давать задний ход",
+"teskari qilmoq; orqaga yurmoq",
+[
+"The court *reversed* the decision.",
+"He *reversed* the car into the garage."
+]
+],
+[
+"mode",
+2204,
+"n",
+"режим, способ",
+"rejim, usul",
+[
+"Put your phone in silent *mode*.",
+"What is your *mode* of travel?"
+]
+],
+[
+"mirror",
+2205,
+"n",
+"зеркало",
+"ko‘zgu, oyna",
+[
+"She looked in the *mirror*.",
+"There is a big *mirror* in the hall."
+]
+],
+[
+"awful",
+2206,
+"adj",
+"ужасный",
+"dahshatli, juda yomon",
+[
+"The weather is *awful*.",
+"I feel *awful* today."
+]
+],
+[
+"pose",
+2207,
+"v",
+"представлять (проблему); позировать",
+"tug‘dirmoq (muammo); suratga tushmoq",
+[
+"This *poses* a problem for us.",
+"They *posed* for a photo."
+]
+],
+[
+"adjust",
+2208,
+"v",
+"регулировать, приспосабливать(ся)",
+"sozlamoq, moslashmoq",
+[
+"*Adjust* the seat to your height.",
+"It takes time to *adjust* to a new job."
+]
+],
+[
+"creative",
+2209,
+"adj",
+"творческий, креативный",
+"ijodiy, ijodkor",
+[
+"She is a very *creative* person.",
+"We need a *creative* solution."
+]
+],
+[
+"nowadays",
+2210,
+"adv",
+"в наше время, сейчас",
+"hozirgi kunda",
+[
+"*Nowadays* everyone has a phone.",
+"Life is faster *nowadays*."
+]
+],
+[
+"poem",
+2211,
+"n",
+"стихотворение",
+"she’r",
+[
+"She wrote a *poem* about spring.",
+"I learned the *poem* by heart."
+]
+],
+[
+"agricultural",
+2212,
+"adj",
+"сельскохозяйственный",
+"qishloq xo‘jaligiga oid",
+[
+"It is an *agricultural* region.",
+"The country exports *agricultural* products."
+]
+],
+[
+"competitor",
+2213,
+"n",
+"конкурент, соперник",
+"raqobatchi, raqib",
+[
+"Our main *competitor* lowered its prices.",
+"There were fifty *competitors* in the race."
+]
+],
+[
+"alcohol",
+2214,
+"n",
+"алкоголь",
+"alkogol, spirtli ichimlik",
+[
+"I don't drink *alcohol*.",
+"*Alcohol* is bad for your health."
+]
+],
+[
+"festival",
+2215,
+"n",
+"фестиваль, праздник",
+"festival, bayram",
+[
+"We went to a music *festival*.",
+"The film *festival* is in May."
+]
+],
+[
+"vegetable",
+2216,
+"n",
+"овощ",
+"sabzavot",
+[
+"Eat more *vegetables*.",
+"We grow *vegetables* in our garden."
+],
+"🥦"
+],
+[
+"van",
+2217,
+"n",
+"фургон, микроавтобус",
+"furgon, mikroavtobus",
+[
+"A *van* delivered the furniture.",
+"He drives a white *van*."
+]
+],
+[
+"confident",
+2218,
+"adj",
+"уверенный",
+"ishonchli, o‘ziga ishongan",
+[
+"She is a *confident* speaker.",
+"I am *confident* that we will win."
+]
+],
+[
+"planet",
+2219,
+"n",
+"планета",
+"sayyora",
+[
+"Earth is our *planet*.",
+"Mars is a red *planet*."
+],
+"🪐"
+],
+[
+"curve",
+2220,
+"n",
+"кривая, изгиб, поворот",
+"egri chiziq, burilish",
+[
+"The road has a sharp *curve*.",
+"Draw a *curve* on the paper."
+]
+],
+[
+"knee",
+2221,
+"n",
+"колено",
+"tizza",
+[
+"I hurt my *knee*.",
+"The child sat on her *knee*."
+]
+],
+[
+"overcome",
+2222,
+"v",
+"преодолевать",
+"yengib o‘tmoq, bartaraf etmoq",
+[
+"She *overcame* her fear.",
+"We must *overcome* these problems."
+]
+],
+[
+"web",
+2223,
+"n",
+"паутина; сеть (интернет)",
+"o‘rgimchak to‘ri; tarmoq (internet)",
+[
+"I found it on the *web*.",
+"A spider made a *web* in the corner."
+]
+],
+[
+"depth",
+2224,
+"n",
+"глубина",
+"chuqurlik",
+[
+"What is the *depth* of the lake?",
+"We studied the topic in *depth*."
+]
+],
+[
+"entrance",
+2225,
+"n",
+"вход",
+"kirish joyi",
+[
+"The *entrance* is on the left.",
+"We met at the *entrance* to the park."
+]
+],
+[
+"log",
+2226,
+"n",
+"бревно; журнал (записей)",
+"g‘o‘la; jurnal (yozuvlar)",
+[
+"We sat on a *log* by the fire.",
+"The captain wrote in the *log*."
+]
+],
+[
+"giant",
+2227,
+"adj",
+"гигантский",
+"ulkan, bahaybat",
+[
+"It is a *giant* tree.",
+"The company made a *giant* step forward."
+]
+],
+[
+"god",
+2228,
+"n",
+"бог",
+"xudo, tangri",
+[
+"Do you believe in *God*?",
+"Thank *God* you are safe!"
+]
+],
+[
+"portion",
+2229,
+"n",
+"порция, часть",
+"porsiya, ulush",
+[
+"The *portions* in this restaurant are big.",
+"A *portion* of the money goes to charity."
+]
+],
+[
+"substance",
+2230,
+"n",
+"вещество; суть",
+"modda; mohiyat",
+[
+"It is a dangerous *substance*.",
+"There is no *substance* in his words."
+]
+],
+[
+"extensive",
+2231,
+"adj",
+"обширный",
+"keng, katta hajmli",
+[
+"He has *extensive* experience.",
+"The storm caused *extensive* damage."
+]
+],
+[
+"interpret",
+2232,
+"v",
+"толковать; переводить (устно)",
+"talqin qilmoq; tarjima qilmoq (og‘zaki)",
+[
+"How do you *interpret* this dream?",
+"She *interpreted* for the visitors."
+]
+],
+[
+"independence",
+2233,
+"n",
+"независимость",
+"mustaqillik",
+[
+"The country got its *independence* in 1991.",
+"Young people want *independence*."
+]
+],
+[
+"sugar",
+2234,
+"n",
+"сахар",
+"shakar",
+[
+"Do you take *sugar* in your tea?",
+"Eat less *sugar*."
+]
+],
+[
+"inner",
+2235,
+"adj",
+"внутренний",
+"ichki",
+[
+"She has great *inner* strength.",
+"The *inner* room is quiet."
+]
+],
+[
+"harm",
+2236,
+"n",
+"вред",
+"zarar",
+[
+"There is no *harm* in asking.",
+"Smoking does a lot of *harm*."
+]
+],
+[
+"consult",
+2237,
+"v",
+"консультироваться, советоваться",
+"maslahatlashmoq",
+[
+"You should *consult* a doctor.",
+"I *consulted* my lawyer."
+]
+],
+[
+"pink",
+2238,
+"adj",
+"розовый",
+"pushti",
+[
+"She wore a *pink* dress.",
+"The flowers are *pink*."
+]
+],
+[
+"shadow",
+2239,
+"n",
+"тень",
+"soya",
+[
+"I saw a dark *shadow* on the wall.",
+"The tree gives a long *shadow*."
+]
+],
+[
+"strip",
+2240,
+"n",
+"полоса, полоска",
+"tasma, yo‘l-yo‘l bo‘lak",
+[
+"Cut the paper into *strips*.",
+"A *strip* of land runs along the river."
+]
+],
+[
+"smooth",
+2241,
+"adj",
+"гладкий, ровный",
+"silliq, tekis",
+[
+"The table has a *smooth* surface.",
+"The road is *smooth*."
+]
+],
+[
+"intervention",
+2242,
+"n",
+"вмешательство",
+"aralashuv",
+[
+"The *intervention* of the police stopped the fight.",
+"Government *intervention* helped the banks."
+]
+],
+[
+"impress",
+2243,
+"v",
+"впечатлять",
+"taassurot qoldirmoq",
+[
+"Her work *impressed* me.",
+"He wants to *impress* his boss."
+]
+],
+[
+"exam",
+2244,
+"n",
+"экзамен",
+"imtihon",
+[
+"I have an *exam* tomorrow.",
+"She passed the *exam*."
+],
+"📝"
+],
+[
+"vice",
+2245,
+"n",
+"порок; заместитель (vice president)",
+"illat; o‘rinbosar (vice president)",
+[
+"Smoking is his only *vice*.",
+"She is the *vice* president of the company."
+]
+],
+[
+"radical",
+2246,
+"adj",
+"радикальный, коренной",
+"radikal, tubdan",
+[
+"We need a *radical* change.",
+"He has *radical* views."
+]
+],
+[
+"similarly",
+2247,
+"adv",
+"подобным образом",
+"shunga o‘xshab, xuddi shunday",
+[
+"The two brothers dress *similarly*.",
+"*Similarly*, prices fell in other cities."
+]
+],
+[
+"behave",
+2248,
+"v",
+"вести себя",
+"o‘zini tutmoq",
+[
+"The children *behaved* well.",
+"*Behave* yourself!"
+]
+],
+[
+"loud",
+2249,
+"adj",
+"громкий",
+"baland (ovoz), shovqinli",
+[
+"The music is too *loud*.",
+"He has a *loud* voice."
+],
+"🔊"
+],
+[
+"dimension",
+2250,
+"n",
+"измерение, размер",
+"o‘lcham",
+[
+"What are the *dimensions* of the room?",
+"The problem has a new *dimension*."
+]
+],
+[
+"subsequent",
+2251,
+"adj",
+"последующий",
+"keyingi, so‘nggi",
+[
+"The first test was easy; *subsequent* tests were harder.",
+"In *subsequent* years the city grew."
+]
+],
+[
+"infection",
+2252,
+"n",
+"инфекция",
+"infeksiya, yuqumli kasallik",
+[
+"He has an ear *infection*.",
+"Wash your hands to avoid *infection*."
+]
+],
+[
+"jacket",
+2253,
+"n",
+"куртка, пиджак",
+"kurtka, pidjak",
+[
+"Put on your *jacket*.",
+"He wore a black *jacket*."
+],
+"🧥"
+],
+[
+"efficiency",
+2254,
+"n",
+"эффективность",
+"samaradorlik",
+[
+"We need to improve the *efficiency* of our work.",
+"The new machine increased *efficiency*."
+]
+],
+[
+"dirty",
+2255,
+"adj",
+"грязный",
+"iflos, kir",
+[
+"Your hands are *dirty*.",
+"The floor is *dirty*."
+]
+],
+[
+"statistic",
+2256,
+"n",
+"статистика, статистический показатель",
+"statistika, statistik ko‘rsatkich",
+[
+"The *statistics* show that crime is falling.",
+"It is an interesting *statistic*."
+]
+],
+[
+"regularly",
+2257,
+"adv",
+"регулярно",
+"muntazam ravishda",
+[
+"I go to the gym *regularly*.",
+"We meet *regularly*."
+]
+],
+[
+"resort",
+2258,
+"n",
+"курорт",
+"kurort, dam olish maskani",
+[
+"We stayed at a ski *resort*.",
+"It is a popular sea *resort*."
+]
+],
+[
+"iron",
+2259,
+"n",
+"железо; утюг",
+"temir; dazmol",
+[
+"The gate is made of *iron*.",
+"I need an *iron* for my shirt."
+]
+],
+[
+"broadcast",
+2260,
+"v",
+"транслировать, передавать",
+"efirga uzatmoq, translyatsiya qilmoq",
+[
+"The match was *broadcast* live.",
+"The channel *broadcasts* news all day."
+]
+],
+[
+"membership",
+2261,
+"n",
+"членство",
+"a’zolik",
+[
+"My gym *membership* costs 30 dollars a month.",
+"*Membership* of the club is free."
+]
+],
+[
+"bread",
+2262,
+"n",
+"хлеб",
+"non",
+[
+"I bought fresh *bread*.",
+"Would you like some *bread*?"
+],
+"🍞"
+],
+[
+"blind",
+2263,
+"adj",
+"слепой",
+"ko‘r, ko‘zi ojiz",
+[
+"The old man is *blind*.",
+"She has been *blind* since birth."
+]
+],
+[
+"pure",
+2264,
+"adj",
+"чистый, без примесей",
+"sof, toza",
+[
+"The ring is made of *pure* gold.",
+"The water is *pure*."
+]
+],
+[
+"bloody",
+2265,
+"adj",
+"кровавый",
+"qonli",
+[
+"It was a *bloody* battle.",
+"He had a *bloody* nose."
+]
+],
+[
+"ally",
+2266,
+"n",
+"союзник",
+"ittifoqchi",
+[
+"The two countries are *allies*.",
+"She is my best *ally* at work."
+]
+],
+[
+"quantity",
+2267,
+"n",
+"количество",
+"miqdor",
+[
+"We need a large *quantity* of water.",
+"Quality is more important than *quantity*."
+]
+],
+[
+"bend",
+2268,
+"v",
+"сгибать(ся), наклонять(ся)",
+"egmoq, egilmoq",
+[
+"*Bend* your knees.",
+"He *bent* down to pick up the key."
+]
+],
+[
+"mature",
+2269,
+"adj",
+"зрелый, взрослый",
+"yetuk, ulg‘aygan",
+[
+"She is very *mature* for her age.",
+"He is a *mature* person."
+]
+],
+[
+"briefly",
+2270,
+"adv",
+"кратко, ненадолго",
+"qisqacha, qisqa vaqt",
+[
+"She spoke *briefly* about the plan.",
+"We met *briefly* yesterday."
+]
+],
+[
+"alarm",
+2271,
+"n",
+"будильник; тревога, сигнализация",
+"budilnik; trevoga, signalizatsiya",
+[
+"I set the *alarm* for six.",
+"The fire *alarm* went off."
+]
+],
+[
+"disturb",
+2272,
+"v",
+"беспокоить, мешать",
+"bezovta qilmoq, xalaqit bermoq",
+[
+"Please don't *disturb* me.",
+"The noise *disturbed* my sleep."
+]
+],
+[
+"sustain",
+2273,
+"v",
+"поддерживать, выдерживать",
+"qo‘llab turmoq, saqlab turmoq",
+[
+"We can't *sustain* this level of spending.",
+"Hope *sustained* her."
+]
+],
+[
+"flood",
+2274,
+"n",
+"наводнение",
+"toshqin, suv bosishi",
+[
+"The *flood* destroyed many houses.",
+"After the rain there was a *flood*."
+]
+],
+[
+"poverty",
+2275,
+"n",
+"бедность",
+"qashshoqlik, kambag‘allik",
+[
+"Many people live in *poverty*.",
+"The government fights *poverty*."
+]
+],
+[
+"crazy",
+2276,
+"adj",
+"сумасшедший, безумный",
+"aqldan ozgan, telba",
+[
+"It is a *crazy* idea.",
+"Are you *crazy*?"
+]
+],
+[
+"cite",
+2277,
+"v",
+"цитировать, ссылаться",
+"iqtibos keltirmoq, misol keltirmoq",
+[
+"She *cited* a study from 2020.",
+"He *cited* three examples."
+]
+],
+[
+"newly",
+2278,
+"adv",
+"недавно, заново",
+"yaqinda, yangidan",
+[
+"They are a *newly* married couple.",
+"The *newly* built house is nice."
+]
+],
+[
+"parallel",
+2279,
+"adj",
+"параллельный",
+"parallel",
+[
+"The two streets are *parallel*.",
+"Draw two *parallel* lines."
+]
+],
+[
+"gender",
+2280,
+"n",
+"пол, гендер",
+"jins, gender",
+[
+"Write your name, age and *gender*.",
+"There is a *gender* gap in pay."
+]
+],
+[
+"sponsor",
+2281,
+"n",
+"спонсор",
+"homiy, sponsor",
+[
+"The team has a new *sponsor*.",
+"We are looking for *sponsors*."
+]
+],
+[
+"boot",
+2282,
+"n",
+"ботинок, сапог",
+"etik, botinka",
+[
+"I need new winter *boots*.",
+"He took off his *boots*."
+],
+"🥾"
+],
+[
+"accurate",
+2283,
+"adj",
+"точный",
+"aniq, to‘g‘ri",
+[
+"Is this information *accurate*?",
+"My watch is very *accurate*."
+]
+],
+[
+"dealer",
+2284,
+"n",
+"торговец, дилер",
+"sotuvchi, diler",
+[
+"He is a car *dealer*.",
+"I bought it from a local *dealer*."
+]
+],
+[
+"button",
+2285,
+"n",
+"кнопка; пуговица",
+"tugma",
+[
+"Press the red *button*.",
+"A *button* came off my shirt."
+]
+],
+[
+"burden",
+2286,
+"n",
+"бремя, ноша",
+"yuk, og‘irlik",
+[
+"I don't want to be a *burden* to you.",
+"The tax *burden* is heavy."
+]
+],
+[
+"desert",
+2287,
+"n",
+"пустыня",
+"cho‘l, sahro",
+[
+"It is very hot in the *desert*.",
+"Camels live in the *desert*."
+],
+"🏜️"
+],
+[
+"mate",
+2288,
+"n",
+"приятель, товарищ",
+"o‘rtoq, do‘st",
+[
+"He is my old school *mate*.",
+"I went out with my *mates*."
+]
+],
+[
+"occasionally",
+2289,
+"adv",
+"иногда, время от времени",
+"ba’zan, vaqti-vaqti bilan",
+[
+"I *occasionally* eat fish.",
+"We meet *occasionally*."
+]
+],
+[
+"shareholder",
+2290,
+"n",
+"акционер",
+"aksiyador",
+[
+"The *shareholders* met yesterday.",
+"She is a major *shareholder* in the company."
+]
+],
+[
+"bowl",
+2291,
+"n",
+"миска, чаша",
+"kosa, tovoq",
+[
+"I ate a *bowl* of soup.",
+"Put the fruit in a *bowl*."
+],
+"🥣"
+],
+[
+"discovery",
+2292,
+"n",
+"открытие",
+"kashfiyot",
+[
+"It was an important *discovery*.",
+"The *discovery* of oil changed the country."
+]
+],
+[
+"resistance",
+2293,
+"n",
+"сопротивление",
+"qarshilik",
+[
+"There was strong *resistance* to the plan.",
+"The body has *resistance* to the disease."
+]
+],
+[
+"bath",
+2294,
+"n",
+"ванна",
+"vanna",
+[
+"I took a hot *bath*.",
+"The children are in the *bath*."
+],
+"🛁"
+],
+[
+"frequency",
+2295,
+"n",
+"частота",
+"chastota, tez-tezlik",
+[
+"The *frequency* of buses is low at night.",
+"Words differ in *frequency*."
+]
+],
+[
+"criticize",
+2296,
+"v",
+"критиковать",
+"tanqid qilmoq",
+[
+"Don't *criticize* me.",
+"The plan was *criticized* by many people."
+]
+],
+[
+"tap",
+2297,
+"n",
+"кран",
+"kran, jo‘mrak",
+[
+"Turn off the *tap*.",
+"The water from the *tap* is cold."
+]
+],
+[
+"philosophy",
+2298,
+"n",
+"философия",
+"falsafa",
+[
+"She studies *philosophy*.",
+"My *philosophy* is simple: work hard."
+]
+],
+[
+"lip",
+2299,
+"n",
+"губа",
+"lab",
+[
+"She bit her *lip*.",
+"His *lips* were dry."
+]
+],
+[
+"attribute",
+2300,
+"n",
+"свойство, качество",
+"xususiyat, sifat",
+[
+"Patience is a useful *attribute*.",
+"What are the main *attributes* of a good leader?"
+]
+]
+]

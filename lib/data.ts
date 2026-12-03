@@ -1,7 +1,7 @@
 import { supabase } from "./supabase";
 import type { Lang } from "./i18n";
 
-export type Word = { id: number; word: string; rank: number; pos: string; level: string; uz: string; ru: string; example: string };
+export type Word = { id: number; word: string; rank: number; pos: string; level: string; uz: string; ru: string; example: string; example2: string };
 export type UserWord = { word_id: number; stage: number; due: string; correct: number; wrong: number };
 export type XpKind = "lesson" | "review" | "grammar" | "listening" | "test";
 
