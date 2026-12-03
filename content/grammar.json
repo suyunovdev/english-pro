@@ -1,0 +1,86 @@
+[
+  {
+    "level": "A1",
+    "title_uz": "To be: am / is / are",
+    "title_ru": "Глагол to be: am / is / are",
+    "explain_uz": "To be fe’li «bo‘lmoq» ma’nosini beradi va shaxsga qarab o‘zgaradi: I am, he/she/it is, we/you/they are.\nInkor: am not, is not (isn’t), are not (aren’t).\nSavol: fe’l gap boshiga chiqadi — Are you a student? Is she at home?",
+    "explain_ru": "Глагол to be («быть») меняется по лицам: I am, he/she/it is, we/you/they are.\nОтрицание: am not, is not (isn’t), are not (aren’t).\nВопрос: глагол ставится в начало — Are you a student? Is she at home?",
+    "questions": [
+      { "prompt": "I ___ a student.", "options": ["am", "is", "are", "be"], "answer": 0, "uz": "I bilan har doim am keladi.", "ru": "С I всегда используется am." },
+      { "prompt": "She ___ my sister.", "options": ["am", "are", "is", "be"], "answer": 2, "uz": "He, she, it bilan is ishlatiladi.", "ru": "С he, she, it используется is." },
+      { "prompt": "They ___ at home now.", "options": ["is", "am", "be", "are"], "answer": 3, "uz": "We, you, they bilan are ishlatiladi.", "ru": "С we, you, they используется are." },
+      { "prompt": "___ you from Tashkent?", "options": ["Is", "Are", "Am", "Do"], "answer": 1, "uz": "Savolda to be gap boshiga chiqadi: Are you ...?", "ru": "В вопросе to be ставится в начало: Are you ...?" },
+      { "prompt": "He ___ a doctor. He is a teacher.", "options": ["aren’t", "am not", "isn’t", "not"], "answer": 2, "uz": "He bilan inkor shakli: is not = isn’t.", "ru": "Отрицание с he: is not = isn’t." }
+    ]
+  },
+  {
+    "level": "A1",
+    "title_uz": "Artikllar: a / an / the",
+    "title_ru": "Артикли: a / an / the",
+    "explain_uz": "A / an — birlikdagi sanaladigan ot birinchi marta tilga olinganda: a book, an apple. Unli tovush oldidan an keladi.\nThe — aniq, suhbatdoshga ma’lum narsa haqida: the book on the table. Yagona narsalar bilan ham the: the sun.",
+    "explain_ru": "A / an — перед исчисляемым существительным в единственном числе, когда о нём говорят впервые: a book, an apple. Перед гласным звуком ставится an.\nThe — о конкретном, известном предмете: the book on the table. С единственными в своём роде тоже the: the sun.",
+    "questions": [
+      { "prompt": "I have ___ apple.", "options": ["a", "an", "the", "—"], "answer": 1, "uz": "Apple unli tovush bilan boshlanadi, shuning uchun an.", "ru": "Apple начинается с гласного звука, поэтому an." },
+      { "prompt": "She is ___ teacher.", "options": ["an", "the", "a", "—"], "answer": 2, "uz": "Kasb haqida gapirganda a/an ishlatiladi; teacher undosh bilan boshlanadi.", "ru": "С профессиями используется a/an; teacher начинается с согласного." },
+      { "prompt": "___ sun is very bright today.", "options": ["A", "An", "—", "The"], "answer": 3, "uz": "Quyosh yagona, shuning uchun the.", "ru": "Солнце одно, поэтому the." },
+      { "prompt": "I bought a book. ___ book is very interesting.", "options": ["The", "A", "An", "—"], "answer": 0, "uz": "Kitob ikkinchi marta tilga olinmoqda — endi u aniq: the.", "ru": "Книга упоминается второй раз — она уже конкретная: the." },
+      { "prompt": "He works for ___ hour every morning.", "options": ["a", "the", "—", "an"], "answer": 3, "uz": "Hour so‘zida h o‘qilmaydi, unli tovush bilan boshlanadi: an hour.", "ru": "В слове hour буква h не читается, слово начинается с гласного звука: an hour." }
+    ]
+  },
+  {
+    "level": "A1",
+    "title_uz": "Otlarning ko‘pligi",
+    "title_ru": "Множественное число существительных",
+    "explain_uz": "Ko‘plik odatda -s bilan yasaladi: book → books.\n-s, -sh, -ch, -x bilan tugasa -es: box → boxes.\nUndosh + y → -ies: city → cities.\nBa’zi otlar qoidaga bo‘ysunmaydi: man → men, woman → women, child → children.",
+    "explain_ru": "Множественное число обычно образуется с -s: book → books.\nПосле -s, -sh, -ch, -x добавляется -es: box → boxes.\nСогласная + y → -ies: city → cities.\nНекоторые существительные — исключения: man → men, woman → women, child → children.",
+    "questions": [
+      { "prompt": "one book — two ___", "options": ["bookes", "books", "book", "bookies"], "answer": 1, "uz": "Oddiy holat: -s qo‘shiladi.", "ru": "Обычный случай: добавляется -s." },
+      { "prompt": "one city — three ___", "options": ["citys", "cityes", "cities", "city"], "answer": 2, "uz": "Undosh + y → -ies.", "ru": "Согласная + y → -ies." },
+      { "prompt": "one child — five ___", "options": ["childs", "childes", "childrens", "children"], "answer": 3, "uz": "Child — istisno: children.", "ru": "Child — исключение: children." },
+      { "prompt": "one box — two ___", "options": ["boxes", "boxs", "boxies", "box"], "answer": 0, "uz": "-x bilan tugagan otlarga -es qo‘shiladi.", "ru": "К словам на -x добавляется -es." },
+      { "prompt": "one man — two ___", "options": ["mans", "men", "mens", "manes"], "answer": 1, "uz": "Man — istisno: men.", "ru": "Man — исключение: men." }
+    ]
+  },
+  {
+    "level": "A1",
+    "title_uz": "Present Simple",
+    "title_ru": "Present Simple",
+    "explain_uz": "Odat va doimiy ish-harakatlar uchun: I work, you work, we work, they work.\nHe / she / it bilan fe’lga -s qo‘shiladi: she works.\nInkor: do not (don’t), he/she/it bilan does not (doesn’t) + asosiy fe’l.\nSavol: Do you work? Does she work?",
+    "explain_ru": "Для привычек и постоянных действий: I work, you work, we work, they work.\nС he / she / it к глаголу добавляется -s: she works.\nОтрицание: do not (don’t), с he/she/it — does not (doesn’t) + основной глагол.\nВопрос: Do you work? Does she work?",
+    "questions": [
+      { "prompt": "She ___ in a bank.", "options": ["work", "works", "working", "is work"], "answer": 1, "uz": "She bilan fe’lga -s qo‘shiladi.", "ru": "С she к глаголу добавляется -s." },
+      { "prompt": "We ___ coffee in the morning.", "options": ["drinks", "drinking", "drink", "does drink"], "answer": 2, "uz": "We bilan fe’l o‘zgarmaydi.", "ru": "С we глагол не меняется." },
+      { "prompt": "He ___ like fish.", "options": ["don’t", "isn’t", "not", "doesn’t"], "answer": 3, "uz": "He bilan inkor: doesn’t + asosiy fe’l.", "ru": "Отрицание с he: doesn’t + основной глагол." },
+      { "prompt": "___ you speak English?", "options": ["Do", "Does", "Are", "Is"], "answer": 0, "uz": "You bilan savol Do orqali yasaladi.", "ru": "С you вопрос образуется с Do." },
+      { "prompt": "___ your brother live here?", "options": ["Do", "Is", "Does", "Are"], "answer": 2, "uz": "Your brother = he, shuning uchun Does.", "ru": "Your brother = he, поэтому Does." }
+    ]
+  },
+  {
+    "level": "A1",
+    "title_uz": "Present Continuous",
+    "title_ru": "Present Continuous",
+    "explain_uz": "Ayni hozir sodir bo‘layotgan ish-harakat uchun: am / is / are + fe’l-ing.\nI am reading. She is cooking. They are playing.\nInkor: is not reading. Savol: Are you listening?\nNow, at the moment so‘zlari ko‘pincha shu zamonni bildiradi.",
+    "explain_ru": "Для действия, которое происходит прямо сейчас: am / is / are + глагол-ing.\nI am reading. She is cooking. They are playing.\nОтрицание: is not reading. Вопрос: Are you listening?\nСлова now, at the moment часто указывают на это время.",
+    "questions": [
+      { "prompt": "Look! The children ___ in the garden.", "options": ["play", "plays", "are playing", "is playing"], "answer": 2, "uz": "Look! — ish hozir bo‘lyapti; children ko‘plikda, shuning uchun are playing.", "ru": "Look! — действие происходит сейчас; children во множественном числе, поэтому are playing." },
+      { "prompt": "I ___ a book now.", "options": ["am reading", "reads", "is reading", "read"], "answer": 0, "uz": "I bilan am + fe’l-ing.", "ru": "С I: am + глагол-ing." },
+      { "prompt": "She ___ dinner at the moment.", "options": ["cook", "are cooking", "cooks", "is cooking"], "answer": 3, "uz": "She bilan is + fe’l-ing.", "ru": "С she: is + глагол-ing." },
+      { "prompt": "___ you listening to me?", "options": ["Do", "Are", "Is", "Does"], "answer": 1, "uz": "Savolda to be oldinga chiqadi: Are you listening?", "ru": "В вопросе to be выходит вперёд: Are you listening?" },
+      { "prompt": "He ___ TV now. He is sleeping.", "options": ["doesn’t watching", "not watching", "isn’t watching", "aren’t watching"], "answer": 2, "uz": "Inkor: is not (isn’t) + fe’l-ing.", "ru": "Отрицание: is not (isn’t) + глагол-ing." }
+    ]
+  },
+  {
+    "level": "A2",
+    "title_uz": "Past Simple",
+    "title_ru": "Past Simple",
+    "explain_uz": "O‘tgan zamonda tugallangan ish-harakat uchun. To‘g‘ri fe’llarga -ed qo‘shiladi: work → worked.\nNoto‘g‘ri fe’llar yodlanadi: go → went, see → saw, buy → bought.\nInkor: did not (didn’t) + asosiy fe’l. Savol: Did you go?\nYesterday, last week, ago so‘zlari shu zamonni bildiradi.",
+    "explain_ru": "Для завершённого действия в прошлом. К правильным глаголам добавляется -ed: work → worked.\nНеправильные глаголы нужно запомнить: go → went, see → saw, buy → bought.\nОтрицание: did not (didn’t) + основной глагол. Вопрос: Did you go?\nСлова yesterday, last week, ago указывают на это время.",
+    "questions": [
+      { "prompt": "Yesterday I ___ to the cinema.", "options": ["go", "goes", "went", "gone"], "answer": 2, "uz": "Go — noto‘g‘ri fe’l, o‘tgan zamoni went.", "ru": "Go — неправильный глагол, прошедшее время went." },
+      { "prompt": "She ___ in a shop last year.", "options": ["worked", "works", "work", "working"], "answer": 0, "uz": "To‘g‘ri fe’lga -ed qo‘shiladi.", "ru": "К правильному глаголу добавляется -ed." },
+      { "prompt": "We ___ see him at the party.", "options": ["don’t", "wasn’t", "not", "didn’t"], "answer": 3, "uz": "O‘tgan zamonda inkor: didn’t + asosiy fe’l.", "ru": "Отрицание в прошедшем времени: didn’t + основной глагол." },
+      { "prompt": "___ you buy bread yesterday?", "options": ["Do", "Did", "Were", "Does"], "answer": 1, "uz": "O‘tgan zamonda savol Did orqali yasaladi.", "ru": "Вопрос в прошедшем времени образуется с Did." },
+      { "prompt": "He didn’t ___ the film.", "options": ["saw", "sees", "see", "seen"], "answer": 2, "uz": "Didn’t dan keyin fe’l asosiy shaklda keladi.", "ru": "После didn’t глагол стоит в начальной форме." }
+    ]
+  }
+]
