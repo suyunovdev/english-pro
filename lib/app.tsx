@@ -154,6 +154,7 @@ export function Shell({ children, focus = false, skipPlacement = false }: { chil
   const links: [string, string][] = [
     ["/", t("nav_home")],
     ["/grammar/", t("nav_grammar")],
+    ["/read/", t("nav_read")],
     ["/listening/", t("nav_listening")],
   ];
   if (staff) links.push(["/teacher/", t("nav_teacher")]);
