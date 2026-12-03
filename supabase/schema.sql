@@ -43,10 +43,20 @@ create table public.xp_events (
   id bigint generated always as identity primary key,
   user_id uuid not null references public.profiles on delete cascade,
   amount numeric(6, 2) not null check (amount > 0 and amount <= 20),
-  kind text not null check (kind in ('lesson', 'review', 'grammar', 'listening', 'test')),
+  kind text not null check (kind in ('lesson', 'review', 'grammar', 'listening', 'test', 'reading')),
   created_at timestamptz not null default now()
 );
 create index xp_events_user_idx on public.xp_events (user_id, created_at);
+
+create table public.reading_results (
+  id bigint generated always as identity primary key,
+  user_id uuid not null references public.profiles on delete cascade,
+  text_id text not null,
+  score int not null,
+  total int not null,
+  created_at timestamptz not null default now()
+);
+create index reading_results_user_idx on public.reading_results (user_id, text_id);
 
 create table public.grammar_topics (
   id bigint generated always as identity primary key,
@@ -146,6 +156,7 @@ alter table public.xp_events enable row level security;
 alter table public.grammar_topics enable row level security;
 alter table public.grammar_questions enable row level security;
 alter table public.grammar_results enable row level security;
+alter table public.reading_results enable row level security;
 alter table public.groups enable row level security;
 alter table public.group_members enable row level security;
 
@@ -175,6 +186,8 @@ create policy xp_select on public.xp_events for select to authenticated using (u
 create policy xp_insert on public.xp_events for insert to authenticated with check (user_id = auth.uid());
 create policy gr_select on public.grammar_results for select to authenticated using (user_id = auth.uid());
 create policy gr_insert on public.grammar_results for insert to authenticated with check (user_id = auth.uid());
+create policy rr_select on public.reading_results for select to authenticated using (user_id = auth.uid());
+create policy rr_insert on public.reading_results for insert to authenticated with check (user_id = auth.uid());
 
 -- guruhlar.
 create policy groups_select on public.groups for select to authenticated

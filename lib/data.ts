@@ -3,10 +3,10 @@ import type { Lang } from "./i18n";
 
 export type Word = { id: number; word: string; rank: number; pos: string; level: string; uz: string; ru: string; example: string; example2: string };
 export type UserWord = { word_id: number; stage: number; due: string; correct: number; wrong: number };
-export type XpKind = "lesson" | "review" | "grammar" | "listening" | "test";
+export type XpKind = "lesson" | "review" | "grammar" | "listening" | "test" | "reading";
 
 /** XP narxlari: 1 XP ≈ 1 daqiqa diqqatli ish. */
-export const XP = { lessonWord: 1, reviewWord: 0.3, grammarQuiz: 3, listeningWord: 0.3, test: 3 };
+export const XP = { lessonWord: 1, reviewWord: 0.3, grammarQuiz: 3, listeningWord: 0.3, test: 3, readText: 2 };
 
 /** Intervalli takrorlash bosqichlari (kun). 0-bosqich — hali o‘rganilmagan. */
 export const INTERVALS = [0, 1, 3, 7, 16, 35, 90];
